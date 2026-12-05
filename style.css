@@ -1,446 +1,100 @@
-* {
-  margin: 0;
-  padding: 0;
-  font-family: "Roboto", sans-serif;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #001118;
-  color: lightgrey;
-}
-
-/*header*/
-#header {
-  width: 100%;
-  height: 100vh;
-  background-image: url(images/header.jpg);
-  background-size: cover;
-  background-position: center;
-}
-
-.container {
-  padding: 10px 10%;
-}
-
-nav {
-  display: flex;
-  justify-content: flex-end;
-  flex-wrap: nowrap;
-}
-
-nav ul li {
-  display: inline-block;
-  list-style: none;
-  margin: 10px 20px;
-}
-
-nav ul li a {
-  color: lightgrey;
-  text-decoration: none;
-  font-size: 18px;
-  position: relative;
-}
-
-nav ul li a::after {
-  content: "";
-  width: 0;
-  height: 3px;
-  background: yellow;
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  transition: 0.5s;
-}
-
-nav ul li a:hover::after {
-  width: 100%;
-}
-
-#header-text h1 {
-  font-size: 60px;
-  margin-top: 23%;
-  margin-left: 9%;
-}
-
-#hero {
-  width: 300px;
-  height: auto;
-  border-radius: 15px;
-  position: absolute;
-  top: 20%;
-  right: 13%;
-}
-
-/*about*/
-
-#about {
-  padding: 80px 0;
-  color: lightgrey;
-}
-
-.row {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-}
-
-.about-col-1 {
-  flex-basis: 35%;
-}
-
-.about-col-1 #me {
-  width: 100%;
-  border-radius: 15px;
-  width: 450px;
-  height: auto;
-  margin-left: 25%;
-}
-
-.about-col-1 #resumepdf {
-  width: 100%;
-  border-radius: 15px;
-  width: 450px;
-  margin-left: 25%;
-}
-
-#resumepdf.hidden,
-.about-col-1 img.hidden {
-  display: none;
-}
-
-.about-col-2 {
-  flex-basis: 50%;
-  padding-right: 150px;
-}
-
-.subtitle {
-  font-size: 60px;
-  font-weight: bold;
-  color: lightgrey;
-}
-
-.about-col-2 p {
-  font-size: 20px;
-}
-
-.tab-titles {
-  display: flex;
-  margin: 20px 0 20px;
-}
-
-.tab-links {
-  margin-right: 50px;
-  font-weight: bold;
-  cursor: pointer;
-  position: relative;
-}
-
-.tab-links::after {
-  content: "";
-  width: 0;
-  height: 3px;
-  background: cyan;
-  position: absolute;
-  left: 0;
-  bottom: -8px;
-  transition: 0.5s;
-}
-
-.tab-links.active-link::after {
-  width: 100%;
-}
-
-.tab-contents ul li {
-  list-style: none;
-  margin: 10px 0;
-}
-
-.tab-contents ul li span {
-  color: cyan;
-  font-size: 15px;
-}
-
-.tab-contents {
-  display: none;
-}
-
-.tab-contents.active-tab {
-  display: block;
-}
-
-.download-btn {
-  display: inline-block;
-  padding: 10px;
-  font-size: 16px;
-  font-weight: bold;
-  color: #fff;
-  background-color: #007bff;
-  border: none;
-  border-radius: 5px;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background-color 0.3s;
-}
-
-.download-btn:hover {
-  background-color: #0056b3;
-}
-
-/*projects*/
-#projects {
-  padding: 50px 0;
-  color: lightgrey;
-}
-
-.project {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 20px;
-  margin-top: 20px;
-  border: 1px solid #ccc;
-  padding: 15px;
-  border-radius: 8px;
-}
-
-.project-image {
-  width: 60%;
-  height: auto;
-  border-radius: 5px;
-}
-
-.project-description {
-  width: 45%;
-  margin-right: 20px;
-  font-size: 20px;
-  line-height: 1;
-}
-
-/* Experience */
-#experiences {
-  padding: 50px 0;
-  color: lightgrey;
-}
-
-.experience {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 20px;
-  margin-top: 20px;
-  border: 1px solid #ccc;
-  padding: 15px;
-  border-radius: 8px;
-}
-
-.experience-description {
-  width: 100%;
-  margin-right: 20px;
-  font-size: 20px;
-  line-height: 1; /* Changed to 1.5 for better readability */
-}
-
-.experience-description h2 {
-  font-size: 26px;
-  margin-bottom: 10px;
-}
-
-.experience-description h3 {
-  font-size: 22px;
-  margin-top: 10px;
-  margin-bottom: 5px;
-}
-
-.experience-description p {
-  margin-bottom: 10px;
-}
-
-.experience-description ul {
-  margin-top: 10px;
-  padding-left: 20px;
-}
-
-.experience-description li {
-  margin-bottom: 10px;
-}
-
-/*contact*/
-.contact-left {
-  flex-basis: 35%;
-}
-
-.contact-right {
-  flex-basis: 60%;
-}
-
-.contact-left p {
-  margin-top: 30px;
-  font-size: 20px;
-}
-
-.contact-left p i {
-  color: cyan;
-  margin-right: 15px;
-  font-size: 30px;
-}
-
-.social-icons {
-  margin-top: 30px;
-}
-
-.social-icons a {
-  text-decoration: none;
-  font-size: 40px;
-  margin-right: 15px;
-  color: lightgrey;
-  display: inline-block;
-  transition: transform 05s;
-}
-
-.social-icons a:hover {
-  color: cyan;
-  transform: translateY(-5px);
-}
-
-.submit-btn {
-  display: inline-block;
-  font-size: 18px;
-  font-weight: bold;
-  color: #ffffff;
-  background-color: #007bff; /* Blue color for the button */
-  border: none;
-  border-radius: 5px;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background-color 0.3s;
-  padding: 14px 60px;
-  margin: 15px 0;
-  cursor: pointer;
-}
-
-.submit-btn:hover {
-  background-color: #0056b3; /* Darker blue on hover */
-}
-
-.contact-right form {
-  width: 100%;
-}
-
-form input,
-form textarea {
-  width: 100%;
-  border: 0;
-  outline: none;
-  background: lightgrey;
-  padding: 15px;
-  margin: 15px 0;
-  color: black;
-  font-size: 18px;
-  border-radius: 5px;
-}
-
-nav .fa-solid {
-  display: none;
-}
-
-#msg {
-  color: lightgray;
-  display: block;
-}
-
-/*css for small screens NEED TO WORK ON*/
-
-@media screen and (max-width: 768px) {
-  .container {
-    padding: 10px 5%;
-  }
-  #hero {
-    width: 200px;
-    right: 5%;
-  }
-  .about-col-1 img {
-    margin-left: 5px;
-  }
-  .about-col-2 {
-    padding-right: 10px;
-  }
-  .subtitle {
-    font-size: 40px;
-  }
-  .tab-links {
-    margin-right: 20px;
-  }
-  .submit-btn {
-    padding: 12px 40px;
-  }
-  form input,
-  form textarea {
-    font-size: 16px;
-  }
-}
-
-@media screen and (max-width: 600px) {
-  #header {
-    background-image: url(mobile);
-  }
-  .header-text {
-    margin-top: 100%;
-    font-size: 16px;
-  }
-  .header-text h1 {
-    font-size: 30px;
-  }
-  nav .fa-solid {
-    display: block;
-    font-size: 25px;
-  }
-  nav ul {
-    background: cyan;
-    position: fixed;
-    top: 0;
-    right: -200px;
-    width: 200px;
-    height: 100vh;
-    padding-top: 50px;
-    z-index: 2;
-  }
-  nav ul li {
-    display: block;
-    margin: 25px;
-  }
-  nav ul .fas {
-    position: absolute;
-    top: 25px;
-    left: 25px;
-    cursor: pointer;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  #hero {
-    width: 150px;
-    right: 0;
-  }
-  .about-col-1 img {
-    width: 300px;
-  }
-  .about-col-2 {
-    padding-right: 5px;
-  }
-  .subtitle {
-    font-size: 30px;
-  }
-  .tab-links {
-    margin-right: 10px;
-    font-size: 16px;
-  }
-  .submit-btn {
-    padding: 10px 30px;
-    font-size: 16px;
-  }
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nathan Tran Huang, Computer Science student at Cal Poly SLO. Projects in software engineering, AI, machine learning, and data science.">
+  <meta name="theme-color" content="#0b1720">
+  <title>Nathan Tran Huang | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home">NH<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#resumes">Resumes</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Cal Poly SLO &middot; Class of 2027</p>
+        <h1 id="hero-title">Hi, I'm Nathan<br>Tran Huang<span>.</span></h1>
+        <p class="hero-subtitle">Computer Science <span class="muted">/</span> AI/ML <span class="muted">/</span> Data Science</p>
+        <p class="intro">I build software, machine learning systems, and data-driven applications. Currently seeking full-time new graduate opportunities in 2027.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">&darr;</span></a><a class="button secondary" href="#resumes">View resumes</a></div>
+        <div class="text-links"><a href="https://github.com/nthuang" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a><a href="https://www.linkedin.com/in/nathan-huang-82010a277/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a><a href="mailto:nathanhuang34@gmail.com">Email &nearr;</a></div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait"><span class="portrait-fallback" aria-hidden="true">NH<span>.</span></span><img src="images/me.jpg" alt="Nathan Tran Huang" onerror="this.hidden=true"></div>
+        <div class="portrait-caption"><span>San Luis Obispo, CA</span><span>Expected May 2027</span></div>
+      </div>
+    </section>
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <div class="section-heading"><p class="eyebrow">01 / Background</p><h2 id="about-title">About me</h2></div>
+      <div class="about-grid">
+        <div class="about-copy"><p>I'm a Computer Science student at California Polytechnic State University, San Luis Obispo, concentrating in Artificial Intelligence and Machine Learning and minoring in Data Science.</p><p>My experience spans undergraduate research in multi-agent AI systems for search and rescue, software engineering through an internship at Spread Goodness, and independent projects in machine learning, computer vision, full-stack development, and analytics.</p><p>Outside of technology, I enjoy badminton, Brazilian jiu-jitsu, fitness, and gaming.</p></div>
+        <article class="panel education"><p class="eyebrow">Education</p><h3>California Polytechnic State University</h3><p class="muted">San Luis Obispo, CA</p><p><strong>B.S. in Computer Science</strong></p><p>Concentration: Artificial Intelligence &amp; Machine Learning<br>Minor: Data Science</p><p class="meta">Sep 2023 &ndash; May 2027 (expected)</p><details><summary>Relevant coursework</summary><p>Data Structures, Design and Analysis of Algorithms, Software Engineering, Database Systems, Operating Systems, Deep Learning, Artificial Intelligence, Applied Multivariate Statistics, Applied Linear Models, Statistical Computing with R, and Knowledge Discovery from Data.</p></details></article>
+      </div>
+    </section>
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <div class="section-heading"><p class="eyebrow">02 / Selected work</p><h2 id="projects-title">Projects</h2><p>Selected projects across software engineering, AI, machine learning, and analytics.</p></div>
+      <div class="project-grid">
+        <article class="panel project-card"><div class="card-top"><span class="category">Agentic AI / Software</span><span class="state">Ongoing</span></div><h3>AI Stock Intelligence Platform</h3><p class="meta">Aug 2026 &ndash; Present</p><p>A multi-agent financial research platform combining technical, fundamental, and quantitative analysis with evidence-grounded LLM synthesis, financial data pipelines, and interactive reporting.</p><div class="metric"><strong>305</strong><span>passing automated tests</span></div><ul class="tags"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li></ul><a class="project-link" href="https://github.com/nthuang/ai-stock-intelligence-platform" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article>
+        <article class="panel project-card"><div class="card-top"><span class="category">Machine learning / Risk</span><span class="state">Ongoing</span></div><h3>Financial Fraud Detection Platform</h3><p class="meta">Nov 2026 &ndash; Present</p><p>A fraud risk modeling project using leakage-safe historical features, chronological evaluation, class imbalance strategies, and decision-threshold optimization on synthetic financial transactions.</p><div class="metric"><strong>0.9664</strong><span>ROC-AUC on held-out data &middot; 6.36M synthetic transactions analyzed</span></div><ul class="tags"><li>Python</li><li>XGBoost</li><li>LightGBM</li><li>SHAP</li></ul><a class="project-link" href="https://github.com/nthuang/fraud-detection-platform" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article>
+        <article class="panel project-card"><div class="card-top"><span class="category">LLMs / Retrieval</span><span class="state">Ongoing</span></div><h3>AI Codebase Intelligence System</h3><p class="meta">Nov 2026 &ndash; Present</p><p>A developer tooling project focused on code-aware indexing, semantic and keyword retrieval, and source-grounded question answering for software repositories.</p><div class="metric"><strong>RAG</strong><span>Code-aware retrieval and grounded explanations</span></div><ul class="tags"><li>Python</li><li>FAISS</li><li>SentenceTransformers</li><li>FastAPI</li></ul><a class="project-link" href="https://github.com/nthuang/codebase-intelligence-system" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article>
+        <article class="panel project-card"><div class="card-top"><span class="category">Computer vision</span><span class="state completed">Completed</span></div><h3>PerceptionOps</h3><p class="meta">Dec 2025 &ndash; Mar 2026</p><p>Road-scene perception using Faster R-CNN object detection and U-Net semantic segmentation on BDD100K, with deep learning evaluation and qualitative error analysis.</p><div class="metric"><strong>84.91%</strong><span>segmentation pixel accuracy &middot; 0.4966 mean IoU</span></div><ul class="tags"><li>PyTorch</li><li>OpenCV</li><li>MLflow</li><li>FiftyOne</li></ul><a class="project-link" href="https://github.com/nthuang/perceptionops" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article>
+        <article class="panel project-card"><div class="card-top"><span class="category">Business intelligence / Data</span><span class="state completed">Completed</span></div><h3>E-Commerce Customer Analytics</h3><p class="meta">Jun 2026 &ndash; Nov 2026</p><p>Customer segmentation, cohort retention, order performance, and seller analytics using PostgreSQL and interactive Power BI dashboards.</p><div class="metric"><strong>96K+</strong><span>orders analyzed &middot; R$13.2M item revenue</span></div><ul class="tags"><li>SQL</li><li>PostgreSQL</li><li>Power BI</li><li>DAX</li><li>Pandas</li></ul><a class="project-link" href="https://github.com/nthuang/ecommerce-customer-analytics" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article>
+        <article class="panel project-card"><div class="card-top"><span class="category">Full-stack development</span><span class="state completed">Completed</span></div><h3>FitForge</h3><p class="meta">Dec 2025 &ndash; Mar 2026</p><p>A full-stack fitness application with exercise search, personalized workout planning, training split management, authentication, and AI-generated workout recommendations.</p><div class="metric"><strong>1,300+</strong><span>exercises in the searchable library</span></div><ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul><div class="text-links"><a class="project-link" href="https://github.com/nthuang/FitForge" target="_blank" rel="noopener noreferrer">View repository &nearr;</a><a class="project-link" href="https://nthuang.github.io/FitForge/" target="_blank" rel="noopener noreferrer">Live demo &nearr;</a></div></article>
+      </div>
+      <details class="archive"><summary>Earlier projects</summary><div class="archive-grid"><article><h3>What's For Dinner?</h3><p>Restaurant discovery and recommendation application built with React, Express, MongoDB, and the Tripadvisor API.</p><a href="https://github.com/hotaco-56/What-sForDinner" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article><article><h3>Spotlist</h3><p>React application for discovering tracks and creating playlists through the Spotify Web API.</p><a href="https://github.com/nthuang/Spotlist" target="_blank" rel="noopener noreferrer">View repository &nearr;</a></article></div></details>
+    </section>
+    <section id="experience" class="section container" aria-labelledby="experience-title">
+      <div class="section-heading"><p class="eyebrow">03 / Professional background</p><h2 id="experience-title">Experience</h2></div>
+      <div class="experience-list">
+        <article class="panel experience-card"><div><p class="category">Research</p><h3>Undergraduate Researcher &ndash; AI4SAR</h3><p class="organization">Cal Poly Computer Science &amp; Software Engineering Department</p><p class="meta">May 2025 &ndash; Oct 2025</p></div><ul><li>Developed a terrain-aware path analysis agent for a nine-agent search-and-rescue architecture.</li><li>Processed OpenStreetMap and USGS elevation data for a 5K+ node, 12K+ edge road-and-trail network.</li><li>Integrated Gemini LLM function calling and structured agent communication through Redis Streams.</li><li>Co-authored and presented the AI Agents for Search and Rescue poster at Cal Poly CENG SURP; published in Cal Poly Digital Commons in October 2025.</li></ul></article>
+        <article class="panel experience-card"><div><p class="category">Internship</p><h3>Software Engineer Intern</h3><p class="organization">Spread Goodness</p><p class="meta">Feb 2025 &ndash; Jun 2025</p></div><ul><li>Integrated Perspective API for pre-post content moderation, using a 0.70 risk threshold to flag toxicity, profanity, insults, and threats.</li><li>Developed user-facing features across a React (Vite) frontend and Firebase backend.</li></ul></article>
+      </div>
+      <details class="archive"><summary>Additional experience and student teams</summary><div class="archive-grid"><article><h3>Cal Poly Robotics &ndash; Software Engineer</h3><p>Contributed to autonomous underwater vehicle navigation, computer vision, and topside control interfaces.</p></article><article><h3>Cal Poly Racing &ndash; Firmware Team</h3><p>Participated in electronics and firmware onboarding and aerocan refactoring.</p></article><article><h3>Mathnasium &ndash; Math Tutor</h3><p class="meta">Sep 2022 &ndash; May 2023</p><p>Provided individualized mathematics instruction and supported student progress and shift coordination.</p></article></div></details>
+    </section>
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <div class="section-heading"><p class="eyebrow">04 / Toolbox</p><h2 id="skills-title">Technical skills</h2></div>
+      <div class="skills-grid">
+        <article class="panel skill-card"><h3>Languages</h3><ul class="tags"><li>Python</li><li>SQL</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>C/C++</li><li>R</li></ul></article>
+        <article class="panel skill-card"><h3>AI &amp; machine learning</h3><ul class="tags"><li>PyTorch</li><li>scikit-learn</li><li>TensorFlow/Keras</li><li>XGBoost</li><li>LightGBM</li><li>LangGraph</li><li>LangChain</li><li>FAISS</li><li>OpenCV</li><li>SHAP</li></ul></article>
+        <article class="panel skill-card"><h3>Data science &amp; analytics</h3><ul class="tags"><li>Pandas</li><li>NumPy</li><li>SciPy</li><li>Matplotlib</li><li>Seaborn</li><li>Power BI</li><li>Tableau</li><li>DAX</li><li>Excel</li></ul></article>
+        <article class="panel skill-card"><h3>Software engineering</h3><ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>FastAPI</li><li>HTML/CSS</li><li>Tailwind CSS</li><li>REST APIs</li></ul></article>
+        <article class="panel skill-card"><h3>Databases &amp; cloud</h3><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Firebase</li><li>Google Cloud</li></ul></article>
+        <article class="panel skill-card"><h3>Developer tools &amp; MLOps</h3><ul class="tags"><li>Docker</li><li>Git/GitHub</li><li>GitHub Actions</li><li>Linux</li><li>MLflow</li><li>FiftyOne</li><li>Pytest</li><li>Jest</li><li>Postman</li></ul></article>
+      </div>
+    </section>
+    <section id="resumes" class="section container" aria-labelledby="resumes-title">
+      <div class="section-heading"><p class="eyebrow">05 / Resume library</p><h2 id="resumes-title">Resumes</h2><p>Choose the resume most relevant to the position.</p></div>
+      <div class="resume-grid">
+        <article class="panel resume-card"><h3>Software Engineering</h3><p>Full-stack, backend, APIs, and software architecture.</p><a href="resumes/Nathan_Huang_SWE_Resume.pdf" target="_blank" rel="noopener">View PDF &nearr;</a><a href="resumes/Nathan_Huang_SWE_Resume.pdf" download>Download &darr;</a></article>
+        <article class="panel resume-card"><h3>AI Engineering</h3><p>Agentic AI, LLM applications, RAG, and evaluation.</p><a href="resumes/Nathan_Huang_AI_Resume.pdf" target="_blank" rel="noopener">View PDF &nearr;</a><a href="resumes/Nathan_Huang_AI_Resume.pdf" download>Download &darr;</a></article>
+        <article class="panel resume-card"><h3>Machine Learning Engineering</h3><p>Model training, inference, deployment, and MLOps.</p><a href="resumes/Nathan_Huang_ML_Resume.pdf" target="_blank" rel="noopener">View PDF &nearr;</a><a href="resumes/Nathan_Huang_ML_Resume.pdf" download>Download &darr;</a></article>
+        <article class="panel resume-card"><h3>Data Science</h3><p>Statistical analysis, predictive modeling, and evaluation.</p><a href="resumes/Nathan_Huang_DS_Resume.pdf" target="_blank" rel="noopener">View PDF &nearr;</a><a href="resumes/Nathan_Huang_DS_Resume.pdf" download>Download &darr;</a></article>
+        <article class="panel resume-card"><h3>Data Analytics</h3><p>SQL, business intelligence, dashboards, and reporting.</p><a href="resumes/Nathan_Huang_DA_Resume.pdf" target="_blank" rel="noopener">View PDF &nearr;</a><a href="resumes/Nathan_Huang_DA_Resume.pdf" download>Download &darr;</a></article>
+      </div>
+    </section>
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <div class="contact-panel panel"><div><p class="eyebrow">06 / Get in touch</p><h2 id="contact-title">Let's connect.</h2><p>Open to full-time new graduate opportunities starting in 2027.</p><a class="email" href="mailto:nathanhuang34@gmail.com">nathanhuang34@gmail.com</a><div class="text-links"><a href="https://github.com/nthuang" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a><a href="https://www.linkedin.com/in/nathan-huang-82010a277/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a><a href="https://leetcode.com/nthuang/" target="_blank" rel="noopener noreferrer">LeetCode &nearr;</a></div></div><a class="button primary" href="mailto:nathanhuang34@gmail.com">Send an email &nearr;</a></div>
+    </section>
+  </main>
+  <footer class="container footer"><p>&copy; <span id="year">2026</span> Nathan Tran Huang</p><a href="#home">Back to top &uarr;</a></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const links = document.querySelector('#nav-links');
+    function closeMenu() { toggle.setAttribute('aria-expanded', 'false'); links.classList.remove('open'); }
+    toggle.addEventListener('click', () => { const open = toggle.getAttribute('aria-expanded') !== 'true'; toggle.setAttribute('aria-expanded', String(open)); links.classList.toggle('open', open); });
+    links.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { closeMenu(); toggle.focus(); } });
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
